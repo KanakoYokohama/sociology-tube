@@ -1541,7 +1541,8 @@
   "handle": "@世界の豆知識チャンネル",
   "country": "",
   "thumb": "https://yt3.ggpht.com/r774CF4jVf4jjPoBipEhtXumKMB-vyw7lpEyw-SB6M23Zg8XgRQNkFgE2_XvjTly-RdNlxvXLw=s88-c-k-c0x00ffffff-no-rj",
-  "hiddenSubs": false
+  "hiddenSubs": false,
+  "news": false
  },
  "UCPyF6as-9QLbCa7WIvbPTdw": {
   "title": "What Makes Japan Tick",
@@ -4439,8 +4440,8 @@
   "news": false
  },
  "UCKkopCIVopHdk7M5Glvi9-g": {
-  "title": "Break The Script",
-  "handle": "@breakthe_script",
+  "title": "Break The Script Hindi",
+  "handle": "@breakthe_script_hindi",
   "country": "IN",
   "thumb": "https://yt3.ggpht.com/2cmC9V9w5O0laAibuea3IKOaiarAPeSiHk6iVZwswV2sv8-_wiQeFnRQ23R51q3OYEv5pD12MBM=s88-c-k-c0x00ffffff-no-rj",
   "hiddenSubs": false,
@@ -13936,7 +13937,7 @@
  },
  "UCM9GZVgunHnanluyRU7hzjQ": {
   "title": "some guy Mike",
-  "handle": "@mikeg9364",
+  "handle": "@someguymikeg",
   "country": "",
   "thumb": "https://yt3.ggpht.com/uVNYzjZ-yBrranwoKkDvxHPxbYjvyA8l3-76uXQWRZw11vUAVhRcAV9piY7-2eqEYoGW4zld=s88-c-k-c0x00ffffff-no-rj",
   "hiddenSubs": false,
@@ -14419,6 +14420,462 @@
   "handle": "@free_audiobook_479",
   "country": "US",
   "thumb": "https://yt3.ggpht.com/t0d6C_s-eVgz812TquCiFxC2HU7EqoN_PCok8IY1ZDPqrFILjYfZfaQit8IgrUjQZ_HRYUxh=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC-Tui6TWwPC1jJHtcLoCXXA": {
+  "title": "The Classic Codes",
+  "handle": "@theclassiccodes",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/kMMSGvEDLNqXZrgUGLOdGn8jX_0WemROhBOCqrfhsUGbqt2sPDDrp7MLpqdzF0ouEt7oWDRllbs=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC0yqjDdsDfmzHasfbEk0qmg": {
+  "title": "大草原ちゃんねる",
+  "handle": "@daisogench",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/YntG3nqsExTCN74q2dAbWudZez0UTIdijejjuNOx7hdoeGKyUc_CkFLp14z6AqxI-gq-XR3d=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC2QtADe9gpJpC-BvdRpAIiA": {
+  "title": "Free Audiobook",
+  "handle": "@free_audiobook_409",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/SqmwwfNzFKFYt1G0sdUQI-CYdTWJEmeT7nLVTP9BRO9tS-IoyPxHZ5v8wLOaRXjt_QH7jIWc=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC1S4F_z4SU8e2JfObwM9ZOg": {
+  "title": "日本再考研究所",
+  "handle": "@nihon_saikou_ken",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/xc8TBZW4i8sS7AOarKpG0cmxxzi7kJSZyeQFJKbJ3zRRkgO0szZHCCqRZfu2cVsWnuokBkiC=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC2r0tNIs0_WQLTnbtVpl1yw": {
+  "title": "Ashley ANDERSON",
+  "handle": "@ashleyanderson-z1y",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_nHNmhgK4mtwlkvbYzWQNsHe7dvV4nJKisK6SmVW8O7u9Pa8T0cWxyinae9f8_eisKzEw=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC2OSZeMCJ2ErVyfI8hUpO8Q": {
+  "title": "アラフィフ氷河期おじさんの地獄日記",
+  "handle": "@iceage-uncle",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/gaHAlPndW43S5ULQz24eQFcHDZVfg77vR7lCpuRusYA0qS6ULsg6buykFWvpKHTgT7dMPEVQPUc=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC4flSkjv9m4IvU3jwsi0ecw": {
+  "title": "Dialogue Society",
+  "handle": "@dialoguesociety",
+  "country": "GB",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_mEbxlZxG94M3OQlUcV1WgCz8-MlT-a1r30yF8oUfdscA=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC46f094bOkcaYGCGuUJuTjw": {
+  "title": "極限の世界",
+  "handle": "@extremeworldjp",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/wbBJrfjo8qV4F-3zneDfIzLcOdPapt_OoxMk7TAo0EZ9afRO6Xby7MVHmUY-B9Xf-AWFYTvanA=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC7EhG39-Wh1AmwcsXGyg3tA": {
+  "title": "House of Vanguards",
+  "handle": "@caribbean-vanguard",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/9qrOqpqke-3K4MUBb6lYUWMsc_h7A_JZTkadCjjcFkjaEITx_nLkJ_fbaWDeJLiYicKCKHjN=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC9D2PrtNExIiHGNHqBhOk2Q": {
+  "title": "Lauren Birney",
+  "handle": "@lauren_5613",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/C9WvuizmHvPMJasvjDSmfadWoeaNmU6KLfiwbnAHxCJHtzcexzU_MkhZFFkaFwhiWnM5phMl7q8=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC7Yjkadbl_x6A7mE-54RXEQ": {
+  "title": "The Functional Melancholic",
+  "handle": "@functionalmelancholic",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/EAS0wjiXYxB0mg_QEapkSuY9z_KWJGa0E-__qstzwWEkM9oZKHmNey1E_VOfv9WbWTwIw2if1_U=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC7qCAvNXX0Pi05tufrDN0XQ": {
+  "title": "Adam Carolla",
+  "handle": "@theadamcarollashow1",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_krQvt9JQu1pt4B8SmsMWsL5PC2XgyEHl_z--N9Y2OjVQ=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCAhVBuRkTVWF4wfW1dcQnrg": {
+  "title": "Joseph Klein",
+  "handle": "@joekl-yr4fq",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/0DHEnLw0_VAM2XAkUUcQK9iuqZhFPN-Qi28l1oYXn0FCT651j5ReNDoD55besIbYez4zJegp=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UC9kI8NFgMUu1mO30Mh9ydeA": {
+  "title": "RhythmVerse",
+  "handle": "@rhythmverse1245",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/ujo0hfgfUp70WfeAJa3WoZhfAGkAa5urZ7XzjXUrQIcp5gIQQxEoCYPTvuqPpjjRHtb5ikWW=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCB6QBMswSK23MrwguUqIDJg": {
+  "title": "夕陽日記",
+  "handle": "@uhi-omoide",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/HDY4Sxt0gBPCQFWnJ64nIMhkixR0o9Jh0sBpBku8c7CIpn6psb43JCDf4j7iMVbbFZ8rvAsoHMk=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCCfzBoDx75FaOq8TQ9stlHQ": {
+  "title": "Arman Ayva",
+  "handle": "@armanayva",
+  "country": "CA",
+  "thumb": "https://yt3.ggpht.com/nD3XecnVE3HB6kVjgN4EuKZP0DYj55sX9cxHx0hIedxwiNLsaOjbq1JC6Fn2XnZ5QZtG5Ng-vVs=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCD7lb3cU__JiKCw8Je5x9Lg": {
+  "title": "Celina",
+  "handle": "@celina10101",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/synFlQbcrgE3LuycczRgkSuw28HJighHKmbW5HJ5-FI1TPbPK_MgkrSOdFRkeZa2GvZZQF1b=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCGP4r-js6Q33Zi0QDR8oi4w": {
+  "title": "Alain Alonso",
+  "handle": "@alainalonso2301",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_kZ9toc4lxOSBJRwIKjBAkBfQz6SfNG3FZVk2kwNG-rsg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCKNaLblhNf0V-47UOiBWPkA": {
+  "title": "Rita Behadini",
+  "handle": "@ritabehadini4902",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_nvXWaQUvbfyNIXWgnLB-YfR1-L0Eyg_9MnYw6jemi06n0=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCLCEuz1BH5-5wjXAirzFDSQ": {
+  "title": "Quietly Stopped",
+  "handle": "@quietlystopped",
+  "country": "PT",
+  "thumb": "https://yt3.ggpht.com/eCOJgZQZKOmsa7Q3o6Irbeiui8_nev7uvCbmTrcsMo9XucP1Brns2ngpuXCgWyM_5UU5RRqFQg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCLSH0qNVTh-N0wLehiT1kPg": {
+  "title": "JUST BE LAWGICAL - A.K.A JBL",
+  "handle": "@justbelawgical",
+  "country": "IN",
+  "thumb": "https://yt3.ggpht.com/mivHzrp0A5mVeWE7YstNEpeuOYTbpii862N9QRYIU905TwsUi-b0NxkuKr3YzZO6StOoAq2R7Q=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCKGybbqzul5J7rtYf8fL0MQ": {
+  "title": "The Drey Dossier",
+  "handle": "@thedreydossier",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/Fy4j1BIrHvOIYlFPfqWiEhVNGIAUvgCoWi-nCKuMiCxmlu3Snmgcm3R_caz2sIHI0w459SJ9Sg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCMT322JXhC-CWFKd7JgTamg": {
+  "title": "World Geopolitcs",
+  "handle": "@worldgeopolitcs",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/SBrMrBqZRsg__yF8jIyAh3_R2Y6MzYg6VRdiTp3LQvsINjInz1FfU-ySgBqfNFQZyOpaFXQWpb4=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCNk9CuLNUITAZ_dIIe8dP8g": {
+  "title": "RCCGipswich",
+  "handle": "@rccgipswich4889",
+  "country": "GB",
+  "thumb": "https://yt3.ggpht.com/nswNVDYOkcFMu4kncuI2mgC1xryWMhXHSVyrQBmBRPHvzCSwhkr6IwcP-Csb76qfpFo9_dJE=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCLx5KMAKGFuAttnvgzjgXIg": {
+  "title": "楽天国",
+  "handle": "@楽天国",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/Exmzr-Fyd-0sNOKP_5H7fyQH1MRGDyTXVZvoqZQLSH1HOT00Bzc82Z7Kx91i3qrYshW0DOhIfQ=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCMemXAEttfKnsKfKeelaYwQ": {
+  "title": "Junzhao Lu",
+  "handle": "@junzhaolu",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_mhsmnYE8s43yKvrOUEuO15ubUhsinTg2sCvnzOqI9_bv10vBFKsBHnJGDP5ESWQFEWmg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCNpF9ye5a82EL1PComcM9YA": {
+  "title": "MS_islamic_vibes",
+  "handle": "@msislamicvibes",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/uACA1dBuziU2FfDCo94JC_kc2FKi8_VUv2CD22TVAHRaDvUpiyGhbCUaF4yiN9isxeVEq4NU1Q=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCRCsNFhKcpZZz6tGVgemKdg": {
+  "title": "Free Audiobook",
+  "handle": "@free_audiobook_425",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/N3udeSCMnJI2taAdPx0NkkyausJ9Uj8weKNaB16na5uAsvdd_G4R2Cdfe6z9kyYcdEsiYIQnvg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCQaP3AXj900CBPsCQTqyphA": {
+  "title": "The Slow Countryside",
+  "handle": "@theslowcountryside",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/McBKLj-Kj59rrLWPPlOLN5_v2jU938oQOPcSqlJQuW6D-m-Wn9qNVe60ow67TO-qRWkNtRwF=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCSNaOHcb0l4iNlxE6ZqQkKw": {
+  "title": "Feminist Perspectives in Health UD",
+  "handle": "@feministperspectivesinhealthud",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/6tdMLcoGXD0zWLVgY6UzW9MK_I8YrJ9jB5pll6eofJSE3p076tjTCLMVZzwKVaUKqe0UvceI5sc=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCVBftI8fEev05KCmSPpVaWA": {
+  "title": "社労士やながわの「年金・給付金・働き方」",
+  "handle": "@年金給付金働き方",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/F7ESkt6kFtmVC65ZYC9_TEtlHVazFPMLXSXSQZBskSI4ODiXQhLu0Mn2Ysv2CyZGNfLbzWyE=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCVrK_pMRp_q8IelpfUCTGLQ": {
+  "title": "Turning Point USA",
+  "handle": "@turningpointusa",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/uf9sZRZaAS8Wnc36BjKpC8Gv8b4TQJ0EbunicclJnn-4nTuvskY3iohx3qb6I8ix37lbY49w=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCWAnocINHMDqTHZ1VWmtOpw": {
+  "title": "Multicultural Church Of Restoration",
+  "handle": "@mcrbrandon",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/91KL68dw6aFWR_jfe8YtCmbANn8D1HwG-T30qe2dQziTud-Q65bjOtxdme2eBxpxNEswyOzgBw=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCZ11GdHKIzktYV5FTb7nNZA": {
+  "title": "Doomer Geopolitics",
+  "handle": "@doomergeopolitics",
+  "country": "SE",
+  "thumb": "https://yt3.ggpht.com/PY5uA0uwBCjztDhEKpBrRL3yzuinaF_HwbYPgTlGpjEgVtyfCGIZtPsVoIfMWbwlM98CzYP9=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCZiK4flXEfTGMIulPTyksrg": {
+  "title": "ソトニホ【海外の反応】",
+  "handle": "@sotoniho",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/oFzN-ViEYkwNiPTgMN9tHbCPRzDF9vIShdpPcSt2uW0-TpLTCEU247njXAi88dpqhlJdbulvcg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCcXD8pOzOAoXQGaN37ce49Q": {
+  "title": "Curious Asia",
+  "handle": "@curiousasia1",
+  "country": "VN",
+  "thumb": "https://yt3.ggpht.com/Q_Cdon7c7VNCpPG57r3vgMHcZ0gUYLOJJovCmcBty1nlB-8yVLn6f-dOi-SDKqjqBFaTX7xJLw=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCbPmn9xCFVYct7ghFQcr0DA": {
+  "title": "Beijing Review",
+  "handle": "@beijingreview",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_lexTEzPt4gR1mjWgqTq0H6SuvrhYAjk2GAwl6qiX8FPXw=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCf89OQeUYUANsFGgwunrASQ": {
+  "title": "Da Li",
+  "handle": "@dali-d5w",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/j2n489VNFgHX3ndSfKg2xXenQKW1-T1q7KO6I_9_400WOdiZMBY6YQWcmmYT2aC6mT881qN15_A=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCeHhPUu_-G3KwKFXNbcAtOQ": {
+  "title": "もしもの世界シミュレーション",
+  "handle": "@もしもの世界シミュレーション",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/a1cPQKFKBT0Umsmnla0zYo5M2LD5Zn6-2H5Q5lGY4gCKVGnClEWf23y1AoRfYM6j-lj7GyCPupo=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCfrV-7FhWGuVVzjT62rIHhg": {
+  "title": "Legacy Library",
+  "handle": "@legacylibrary-m6s",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/OtrFjMNRyjQE21Jjr1Wo0K_P8zroF1uUL7YQTh6PTmAIVZCiw2RaMQ_QvId3fBZ7yoPRjtTvow=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCkVELGwimPhUqqvFEiqWjrA": {
+  "title": "Professional Jealousy Podcast",
+  "handle": "@professional-jealousy",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/ESL_0ZrjCs7V52lyZvyduE5SF-kB-66uduiS0YPsl8A4X7JxhsS8XJ8npKm7N5BufIUeIVEUmQ=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCkDls4ELPZr0AOydrKSesqw": {
+  "title": "Erik K Swanson",
+  "handle": "@erikkswanson",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/7S2X_1JZssVSDbBsdjYju4AQ705ZTALfiYTJ8HP6oOph4yOKZt27_o7o98sYpVzuLe0_AqlyxA=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCm2h0e7F7aY8TpVtu9xx7WQ": {
+  "title": "UKLIVE | Home of The Mike Graham Show",
+  "handle": "@ukliveonline",
+  "country": "GB",
+  "thumb": "https://yt3.ggpht.com/AtYfUgSsLu6hnk0gAVEcTmbfwrn0qO88_nIswaBXk7Gsf6iy6fPV6AkI-ZdXrzcwZhijmiiDyg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UClTg4JaXWdHTO5PFCj6DDOQ": {
+  "title": "nikoev",
+  "handle": "@nikoevl",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/ezUHSgFubzfnaQ7gSlRN0YneySC4AOhE0SSjH0pU0sQ3F_A3aPjAf4pusLiEsK_ONZVPoBbpbg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCmApV9c5_eEMOGj6g3Bvlsg": {
+  "title": "Japan News",
+  "handle": "@japannews-l7y",
+  "country": "AR",
+  "thumb": "https://yt3.ggpht.com/41TBNTIOprx3Qm2CfohGHy_5tCNwu-w2kX14YbNnVlcP4dLPqWQeHpcjSsN_qEUNM-dZDZiz9w=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCpFTNcs-RfE-2-dTewR4nQw": {
+  "title": "LIBERTY RESOLVE",
+  "handle": "@libertyresolve-j9r",
+  "country": "PK",
+  "thumb": "https://yt3.ggpht.com/r_kxdqhyzviwFuCu298CcVsxW0MbZY7idb8LKlHxGC106n0pthdnMiBqEe0GBLS-L25pUaWoaYQ=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCoCamQcMqXTL9HlAc-GDAsQ": {
+  "title": "MindTaboo",
+  "handle": "@mindtaboo",
+  "country": "UG",
+  "thumb": "https://yt3.ggpht.com/QekzWqZ1ht76_rFZf70N70KXBnC416EfI6KZC7MlCnCtIeu292Ip1wRe0I8SWX_UyBHgTwtJvH8=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCs6Bjpa3dKWh8TDqino8grg": {
+  "title": "MeduCurrent",
+  "handle": "@meducurrent",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/etA5MQG7h0LrAx_KaewMcGXcgpEtGkzi99btgQ2EoKW8hQxhk7BwuHHXpgV9Y65dCW9PmU4e=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCsMWWUqLEzLN7QMBgGA43dg": {
+  "title": "Mythoryn",
+  "handle": "@mythoryn-c1u",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/_10xK5nLtF7ZqG33o3f_wOb89UnZCBd3pm2GkKtTS-qvKnDqeeGEGmYtWSXRFok8aqEQFXoUzg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCu4780XDtbwh1PE9YLbCyxQ": {
+  "title": "Marasigan, Gemuel S.",
+  "handle": "@marasigangemuels",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/YxhkMPx3KabIu-oppAKkYVBkab4JVXGIjBvMrlNPdhT5kG8YLoN2ESrx1vqpxMDUhD-juywx=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCsx0TINoR-MQy0cb0r8CUWw": {
+  "title": "世界の謎に迫る",
+  "handle": "@世界の謎に迫る",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/JXx1RI-xDqJsPZ6IdLEcyqzcIrBXFIje6bIVYu0DPhQA7QFK4_MG8a-iR6m7p4UCMRHP3X4P=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCsVQ1WhBPWroz6kHmyyq80Q": {
+  "title": "The Rubric",
+  "handle": "@therubric2030",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/gM2k_mGHNMFaFgLKMTcRHmVpCOS0_z5RV34z49VCrbd2WHRpkJ9k8QiAJXXkG1dnMoeWeiAu0g=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCwV_M8xnxWaL1Mh6cbqpsSw": {
+  "title": "The Economic Podcast for Gen Z",
+  "handle": "@econgenz",
+  "country": "US",
+  "thumb": "https://yt3.ggpht.com/-Obf4mwQbspFN778s-XkZHrs4aEnmJemPPu22ZXt74JWrSciKi70MqVcqhdpEOF-9guSORjxoBQ=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCwTrtGPHe8S-YHTmKf7GPUA": {
+  "title": "Yale Global Justice Program",
+  "handle": "@yaleglobaljusticeprogram",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/5ibFHdP0jxFBP0Tm_AYuln5y_CRtwpqfbdzVJboTci5zP7G_qJOlYxuh6R5G6Ia-zKK5j7qD=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCvPgxYAfv4DJuJwaE7rmfkw": {
+  "title": "Uzma Scholar Sphere ",
+  "handle": "@uzmascholarsphere",
+  "country": "PK",
+  "thumb": "https://yt3.ggpht.com/4KagS-T9nN2HQyatuxCT-Ri4CuWlv2Em7WMqKQX7tWrit9RM7iwWSYVlFjNY91ePDbqCBT4NZg=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCy9T6Mvw4ED9KmRoY-gX0Gg": {
+  "title": "WompTomp",
+  "handle": "@womptomp",
+  "country": "",
+  "thumb": "https://yt3.ggpht.com/b0uPmroexhF1RtyN0IIVvtMbGDzML-7XzxfV6RiHQLN6vap1R8I8tsOyShl7BYpdvj16ncVBHns=s88-c-k-c0x00ffffff-no-rj",
+  "hiddenSubs": false,
+  "news": false
+ },
+ "UCyQdj5TAiWAM7P3_pDMHmxQ": {
+  "title": "人生の分かれ道ノート",
+  "handle": "@人生の分かれ道ノート",
+  "country": "JP",
+  "thumb": "https://yt3.ggpht.com/BZnCTXRGUoNk5l-pF9WUkiqTLyGkl3QTL86VACHXQ2yzXUT1edX3X9737B9i5pErcMIy3q0T=s88-c-k-c0x00ffffff-no-rj",
   "hiddenSubs": false,
   "news": false
  }
